@@ -73,7 +73,7 @@ dksplit.split_topk("chatgptlogin", k=3)   # any k
 ## Links
 
 - Website: [domainkits.com](https://domainkits.com), [ABTdomain.com](https://ABTdomain.com)
-- GitHub: [github.com/ABTdomain/dksplit](https://github.com/ABTdomain/dksplit)
+- GitHub: [github.com/domainkits/dksplit](https://github.com/domainkits/dksplit)
 - Hugging Face: [huggingface.co/ABTdomain/dksplit](https://huggingface.co/ABTdomain/dksplit)
 - PyPI: [pypi.org/project/dksplit](https://pypi.org/project/dksplit)
 

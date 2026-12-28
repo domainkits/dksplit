@@ -64,7 +64,7 @@ optional `might_right` field for genuinely ambiguous cases (e.g.
 brand-versus-compound).
 
 Both benchmark sets ship in this repo's
-[`/benchmark`](https://github.com/ABTdomain/dksplit/tree/main/benchmark)
+[`/benchmark`](https://github.com/domainkits/dksplit/tree/main/benchmark)
 directory: `sample_1000.csv` and `benchmark_5000.csv`, a larger set built the
 same way (also on Hugging Face as
 [ABTdomain/dksplit-benchmark](https://huggingface.co/datasets/ABTdomain/dksplit-benchmark)).
@@ -92,7 +92,7 @@ Top-k coverage (an acceptable segmentation is present within the candidates):
 ### Reproduce it yourself
 
 ```bash
-git clone https://github.com/ABTdomain/dksplit.git
+git clone https://github.com/domainkits/dksplit.git
 cd dksplit/benchmark
 pip install dksplit wordsegment wordninja
 python run_benchmark.py                     # 1,000-sample set
@@ -158,7 +158,7 @@ failure-mode comparisons (dictionary segmenters, DeBERTa-V3, LLMs):
 - Website: [domainkits.com](https://domainkits.com), [abtdomain.com](https://abtdomain.com)
 - PyPI: [pypi.org/project/dksplit](https://pypi.org/project/dksplit)
 - Hugging Face (LLM variant): [ABTdomain/dksplit-qwen-lora](https://huggingface.co/ABTdomain/dksplit-qwen-lora)
-- Issues: [GitHub Issues](https://github.com/ABTdomain/dksplit/issues)
+- Issues: [GitHub Issues](https://github.com/domainkits/dksplit/issues)
 
 ## License
 
@@ -168,7 +168,7 @@ in your README, documentation, about page, or API response metadata.
 
 ## Acknowledgements
 
-<a href="https://eurohpc-ju.europa.eu/"><img src="https://raw.githubusercontent.com/ABTdomain/dksplit/main/docs/images/eurohpc-logo.png" alt="EuroHPC JU" width="80"></a> &nbsp; <a href="https://commission.europa.eu/"><img src="https://raw.githubusercontent.com/ABTdomain/dksplit/main/docs/images/eu-cofunded-logo.png" alt="Co-funded by the EU" width="200"></a>
+<a href="https://eurohpc-ju.europa.eu/"><img src="https://raw.githubusercontent.com/domainkits/dksplit/main/docs/images/eurohpc-logo.png" alt="EuroHPC JU" width="80"></a> &nbsp; <a href="https://commission.europa.eu/"><img src="https://raw.githubusercontent.com/domainkits/dksplit/main/docs/images/eu-cofunded-logo.png" alt="Co-funded by the EU" width="200"></a>
 
 The model was trained on the
 [Leonardo Booster](https://www.hpc.cineca.it/systems/hardware/leonardo/)
